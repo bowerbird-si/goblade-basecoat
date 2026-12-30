@@ -35,7 +35,7 @@ matching one before you start:
 
 | Path | What |
 | --- | --- |
-| `*.go` | The package `gobladebasecoat` |
+| `*.go` | The package `basecoat` |
 | `docs/` | User documentation, published on oss.bowerbird.si |
 | `design/` | Specs, decisions, threat model |
 | `kit.toml` | The kit pin and settings |

@@ -1,0 +1,2 @@
+# Keep upstream bytes stable across platforms for subresource integrity.
+resources/assets/** -text -whitespace

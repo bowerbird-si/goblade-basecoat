@@ -1,0 +1,35 @@
+tagline = "Blade components and pinned Basecoat UI assets for goblade and Laravel for Go."
+lead = "Build forms, menus, dialogs and data tables with Blade tags. Use rendered slots for markup and pass records as Go data."
+install = "go get github.com/bowerbird-si/goblade-basecoat"
+
+[[feature]]
+title = "80 Blade tags"
+text = "Use qualified names or short aliases for 77 UI components and three asset helpers."
+
+[[feature]]
+title = "Forms and navigation"
+text = "Use structured options for searchable selects, keyboard menus, breadcrumbs and tab panels."
+
+[[feature]]
+title = "Pinned assets"
+text = "Serve Basecoat 1.3.0 through Laravel or publish the files to your own static directory."
+
+[[feature]]
+title = "Request settings"
+text = "Set CSP nonces and resolve URLs and integrity hashes for each request."
+
+[[example]]
+title = "Submit a form"
+lang = "blade"
+code = '''
+<x-bc-button type="submit">Save changes</x-bc-button>
+'''
+
+[[example]]
+title = "Open a dialog"
+lang = "blade"
+code = '''
+<x-bc-dialog id="review" trigger="Review" title="Review changes">
+    Check the total before submitting.
+</x-bc-dialog>
+'''
